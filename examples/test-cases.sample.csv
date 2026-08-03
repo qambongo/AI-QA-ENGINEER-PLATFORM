@@ -1,0 +1,11 @@
+id,module,title,description,preconditions,steps,expected_results,priority,role
+TC-001,Employee,Create employee as Admin,Admin creates a new employee record,Admin user exists,"1. Open Employee module
+2. Click Create Employee
+3. Fill mandatory fields
+4. Click Save",Employee is created and appears in the list,High,Admin
+TC-002,Employee,Manager cannot create employee,Verify create is blocked for Manager,Manager user exists,"1. Log in as Manager
+2. Open Employee module
+3. Attempt to click Create Employee",Create action is disabled or returns a permission error,Critical,Manager
+TC-003,Auth,Login with valid credentials,Standard login flow,User account exists,"1. Open login page
+2. Enter valid username and password
+3. Click Submit",User lands on the dashboard,Medium,Employee

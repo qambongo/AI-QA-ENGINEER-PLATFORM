@@ -1,0 +1,20 @@
+{
+  "test_cases": [
+    {
+      "id": "TC-101",
+      "module": "Billing",
+      "title": "Create invoice with existing customer",
+      "description": "Happy-path invoice creation",
+      "preconditions": "An existing customer and at least one product; user has billing access",
+      "steps": [
+        { "order": 1, "action": "Open Billing module" },
+        { "order": 2, "action": "Click New Invoice" },
+        { "order": 3, "action": "Select customer", "data": "Acme Corp" },
+        { "order": 4, "action": "Add product line and save" }
+      ],
+      "expected_results": "Invoice is created in Draft state with correct totals",
+      "priority": "High",
+      "role": "Accountant"
+    }
+  ]
+}
